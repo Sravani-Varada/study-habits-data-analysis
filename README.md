@@ -96,4 +96,4 @@ outputs/
 └── loss_comparison.png
 ```
 
-Generated outputs are intentionally not committed until you run the scripts locally and verify them.
+
