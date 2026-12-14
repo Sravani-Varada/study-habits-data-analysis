@@ -1,0 +1,45 @@
+WEEK 02 – STUDY-TIME STATISTICS
+==========================================
+Study hours: [1.0, 1.5, 2.0, 2.5, 3.0, 3.5, 4.0, 5.0]
+Quiz marks:  [42.0, 48.0, 55.0, 62.0, 68.0, 74.0, 81.0, 88.0]
+
+1. Descriptive statistics
+Study hours:
+  mean: 2.812500
+  median: 2.750000
+  population variance: 1.558594
+  sample variance: 1.781250
+  population std dev: 1.248437
+  sample std dev: 1.334635
+Quiz marks:
+  mean: 64.750000
+  median: 65.000000
+  population variance: 225.187500
+  sample variance: 257.357143
+  population std dev: 15.006249
+  sample std dev: 16.042355
+
+2. Vector operations and paired observations
+Dot product: 1606.000000
+Population covariance: 18.640625
+Pearson correlation: 0.994997
+Interpretation: the paired sample shows a positive linear association. Correlation alone does not prove causation.
+
+3. Gradient descent (standardized inputs, 1000 iterations)
+Learning rate 0.01: final MSE=0.00998054, w=0.994997, b=0.000000, iterations completed=1000
+Learning rate 0.1: final MSE=0.00998054, w=0.994997, b=-0.000000, iterations completed=1000
+Comparison: learning rate 0.1 produced the lower final loss for this run and configuration.
+
+4. Outlier test (last study-hour value changed from 5.0 to 25.0)
+Original mean: 2.812500; outlier mean: 5.312500
+Original median: 2.750000; outlier median: 2.750000
+Original population variance: 1.558594; outlier population variance: 56.246094
+Observation: the extreme value pulls the mean and variance upward substantially, while the median changes less because it depends on the middle ordered values.
+
+5. Constant-vector test
+Constant vector: [5.0, 5.0, 5.0, 5.0, 5.0, 5.0, 5.0, 5.0]
+Standard deviation: 0.000000
+Correlation with quiz marks: undefined (constant vector has zero standard deviation)
+Observation: correlation is undefined when one vector has zero standard deviation; the script handles this without division by zero.
+
+Variance convention: both population (ddof=0) and sample (ddof=1) variance are reported.
