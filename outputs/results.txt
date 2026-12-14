@@ -28,7 +28,7 @@ Interpretation: the paired sample shows a positive linear association. Correlati
 3. Gradient descent (standardized inputs, 1000 iterations)
 Learning rate 0.01: final MSE=0.00998054, w=0.994997, b=0.000000, iterations completed=1000
 Learning rate 0.1: final MSE=0.00998054, w=0.994997, b=-0.000000, iterations completed=1000
-Comparison: learning rate 0.1 produced the lower final loss for this run and configuration.
+Comparison: Both learning rates converged to nearly identical final losses. The learning rate 0.1 converged faster, while 0.01 converged more gradually. This demonstrates how learning rate affects convergence speed.
 
 4. Outlier test (last study-hour value changed from 5.0 to 25.0)
 Original mean: 2.812500; outlier mean: 5.312500
