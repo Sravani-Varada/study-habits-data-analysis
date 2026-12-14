@@ -82,6 +82,14 @@ The parameters are updated using batch gradient descent and mean squared error (
 
 The plot compares the recorded training loss at each iteration. If a learning rate causes unstable or non-finite loss, the script reports it rather than hiding the result.
 
+### Observation
+
+Both learning rates (0.01 and 0.1) converged to nearly the same final
+MSE of approximately 0.00998. However, the learning rate 0.1
+converged faster, while 0.01 showed more gradual convergence.
+A higher learning rate can speed up training, but excessively high
+values may cause instability or divergence.
+
 ## Outlier and constant-vector tests
 
 The outlier test changes the last study-hour value from `5.0` to `25.0`. It compares the original and modified mean, median, and population variance. A large outlier typically pulls the mean and variance more strongly than the median.
